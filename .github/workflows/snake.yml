@@ -1,18 +1,23 @@
-name: Generate Snake
+name: Generate snake
+
+# Writes the contribution-grid snake to the `output` branch. The README points
+# at output/github-contribution-grid-snake{,-dark}.svg, so file names are
+# load-bearing: change them here and the images 404.
+
 on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    permissions:
-      contents: write  # ← this is the fix
     steps:
       - uses: Platane/snk@v3
         with:
@@ -20,7 +25,8 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
