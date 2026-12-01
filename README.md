@@ -110,64 +110,7 @@ AI          OpenAI-compatible APIs · Pollinations · Model Context Protocol
 ```
 $ history | grep -i "2am"
 ```
-
-<details>
-<summary><b>🌸 anime mode</b></summary>
-
-<br/>
-
-```text
-  watching   Frieren: Beyond Journey's End
-  on deck    Medalist S2
-  goat       Gojo Satoru (non-negotiable)
-  comfort    Sword Art Online (yes, unironically)
-```
-
-> frieren taught me that time spent building something good
-> is never wasted, even if no one notices right away
-
-</details>
-
-<details>
-<summary><b>🎮 gamer mode</b></summary>
-
-<br/>
-
-```text
-  exploring    Hyrule, for the 3rd time, from a different angle
-  memory       the first climb up a Divine Beast in BOTW
-  hot take     TOTK's Ultrahand > any other game mechanic
-  build style  chaotic, but it works somehow
-```
-
-</details>
-
-<details>
-<summary><b>⚡ dev confessions</b></summary>
-
-<br/>
-
-```python
-things_i_have_said = [
-    "it works on my machine",
-    "just one more console.log",
-    "I'll clean this up later",       # narrator: he did not
-    "this is a 5 minute fix",         # (4 hours later)
-    "why is fetch() doing that",
-    "the CDN 403s without a referer", # so I gave it one
-    "ngrok is down again, isn't it",
-    "the Docker container just... vibes",
-]
-
-current_mood = "somewhere between 'it works' and 'why does it work'"
-```
-
-</details>
-
----
-
 <div align="center">
-
 ```text
 ╭───────────────────────────────────────────────────────────╮
 │  if you read this far, you're built different.            │
