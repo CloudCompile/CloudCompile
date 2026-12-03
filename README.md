@@ -65,7 +65,7 @@ $ git log --oneline -8
 <!-- RECENT:START -->
 ```text
 13abf35  tonearm                   docs(roadmap): file party mode under 1.0.0, not the shi...  (235)
-d1735fe  inferolli                 free API pack: weather, time, wiki, news, fx, define  (49)
+d1735fe  inferolli                 free API pack: weather, time, wiki, news, fx, define  (50)
 4c96dcf  remote-desktop            fix(clipboard): persist sync cursor and silent catch-up...  (48)
 1488280  hsrzzzcardsshare          Say when a maintenance flag is Enka's, not ours  (35)
 9f03f1c  claude-code-pollinations  UI: env vars panel, file browser, gh CLI in template/bo...  (24)
