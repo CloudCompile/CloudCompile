@@ -64,7 +64,7 @@ $ git log --oneline -8
 
 <!-- RECENT:START -->
 ```text
-13abf35  tonearm                   docs(roadmap): file party mode under 1.0.0, not the shi...  (235)
+330b2ce  tonearm                   test(ui): break-ui fixture sets + host-mode fixes on th...  (237)
 d1735fe  inferolli                 free API pack: weather, time, wiki, news, fx, define  (50)
 4c96dcf  remote-desktop            fix(clipboard): persist sync cursor and silent catch-up...  (48)
 1488280  hsrzzzcardsshare          Say when a maintenance flag is Enka's, not ours  (35)
