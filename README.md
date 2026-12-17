@@ -65,8 +65,8 @@ $ git log --oneline -8
 <!-- RECENT:START -->
 ```text
 330b2ce  tonearm                   test(ui): break-ui fixture sets + host-mode fixes on th...  (237)
+e4ca8d2  remote-desktop            web: a collapsed pill never reopens a menu, and an outs...  (53)
 d1735fe  inferolli                 free API pack: weather, time, wiki, news, fx, define  (50)
-f142572  remote-desktop            Add Discord link to README  (49)
 1488280  hsrzzzcardsshare          Say when a maintenance flag is Enka's, not ours  (35)
 9f03f1c  claude-code-pollinations  UI: env vars panel, file browser, gh CLI in template/bo...  (24)
 2eb7c59  fastvm                    catalog: remove distro-branded Ubuntu identity flavors...  (19)
