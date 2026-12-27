@@ -119,3 +119,9 @@ $ history | grep -i "2am"
 ```
 
 </div>
+
+---
+
+[![Daily check in](https://github.com/CloudCompile/hoyolab-auto-daily/actions/workflows/login.yml/badge.svg)](https://github.com/CloudCompile/hoyolab-auto-daily/actions/workflows/login.yml)
+
+HoYoLAB daily check-in for Genshin Impact, Honkai: Star Rail and Zenless Zone Zero.
